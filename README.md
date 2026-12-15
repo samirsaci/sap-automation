@@ -36,4 +36,8 @@ For **consulting or advising** on analytics and sustainable supply chain transfo
 
 Please have a look at my personal blog: [Personal Website](https://samirsaci.com)
 
+## Go further
 
+- **The full write-up, with the reasoning behind the code:** [WSM3 in SAP Retail: Automate Product Listing with VBA](https://www.samirsaci.com/sap-automation-of-product-listing-for-retail/?utm_source=github&utm_medium=readme&utm_campaign=sap-automation)
+- **Test what you learned:** the [Supply Science App](https://supply-science.com/?utm_source=github&utm_medium=readme&utm_campaign=sap-automation) has quizzes and video lessons on supply chain analytics, free and in the browser.
+- **100+ case studies with their source code:** [samirsaci.com](https://www.samirsaci.com/?utm_source=github&utm_medium=readme&utm_campaign=sap-automation)
